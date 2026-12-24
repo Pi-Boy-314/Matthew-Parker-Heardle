@@ -1,0 +1,482 @@
+[
+  {
+    "groups": [
+      {
+        "name": "Animals",
+        "songs": [
+          "lunar-turtle-dance",
+          "if-i-were-a-dinosaur",
+          "defeated-by-a-butterfly",
+          "birds-eye-view"
+        ]
+      },
+      {
+        "name": "Games",
+        "songs": [
+          "hide-and-seek",
+          "boss-level",
+          "limbo",
+          "mousetrap"
+        ]
+      },
+      {
+        "name": "Outer space",
+        "songs": [
+          "telescope",
+          "morning-star",
+          "king-of-the-universe",
+          "-starry-eyes-interlude"
+        ]
+      },
+      {
+        "name": "Hiding \"par\"",
+        "songs": [
+          "spark",
+          "sparrow",
+          "paradise",
+          "martian-party"
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "name": "Hard to beat",
+        "songs": [
+          "unstoppable",
+          "unbreakable",
+          "immortal",
+          "superhero"
+        ]
+      },
+      {
+        "name": "Sad",
+        "songs": [
+          "melancholy-memories",
+          "bittersweet",
+          "bleeding-hearts",
+          "lonely-city"
+        ]
+      },
+      {
+        "name": "First song on an album",
+        "songs": [
+          "adventure",
+          "wildflower",
+          "what-he-said",
+          "we-go"
+        ]
+      },
+      {
+        "name": "Hiding \"her\"",
+        "songs": [
+          "ninja-archer-matthew-parker-remix",
+          "featherlight",
+          "wherever-you-are",
+          "every-other-day"
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "name": "Christmas",
+        "songs": [
+          "mistletoe-meltdown",
+          "the-12-days-of-christmas-how-it-should-be",
+          "we-3-kings",
+          "reason-for-the-season"
+        ]
+      },
+      {
+        "name": "Can't, won't, ain't",
+        "songs": [
+          "i-wont-look-back",
+          "i-aint-got-no-money",
+          "i-cant-imagine",
+          "jack-frost-cant-freeze-time"
+        ]
+      },
+      {
+        "name": "Four letters long",
+        "songs": [
+          "cool",
+          "fade",
+          "gone",
+          "awol"
+        ]
+      },
+      {
+        "name": "Girls' names",
+        "songs": [
+          "alice",
+          "carol-of-the-bells-if-it-were-made-by-cyborg-santa",
+          "perfect-pearl",
+          "light-of-dawn"
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "name": "Life",
+        "songs": [
+          "last-life",
+          "life-again",
+          "guiding-your-life",
+          "one-life"
+        ]
+      },
+      {
+        "name": "Has the word \"me\"",
+        "songs": [
+          "remember-me",
+          "friend-to-me",
+          "take-me-back",
+          "he-died-to-give-me-life"
+        ]
+      },
+      {
+        "name": "With Sam Bowman",
+        "songs": [
+          "weatherboy",
+          "gravity-strikes-again",
+          "burn-like-embers-re-ignited",
+          "chaotic-neutral-from-young-pop-renegades-vol-2"
+        ]
+      },
+      {
+        "name": "Drop the first letter, still a word",
+        "songs": [
+          "ghost",
+          "spark",
+          "cold",
+          "braver"
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "name": "Dreams and sleep",
+        "songs": [
+          "lucid",
+          "sleepwalking-from-young-pop-renegades-vol-2",
+          "dreams-come-true",
+          "dreamworld"
+        ]
+      },
+      {
+        "name": "Water",
+        "songs": [
+          "tidal-wave",
+          "sailboat",
+          "wishing-well",
+          "bloodstream"
+        ]
+      },
+      {
+        "name": "Several words, same first letter",
+        "songs": [
+          "melancholy-memories",
+          "falling-faster",
+          "lay-low",
+          "picture-perfect-people-matthew-parker-version"
+        ]
+      },
+      {
+        "name": "Two opposites",
+        "songs": [
+          "bittersweet",
+          "ebb-flow",
+          "hide-and-seek",
+          "earth-to-sky"
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "name": "Time",
+        "songs": [
+          "time-stands-still",
+          "jack-frost-cant-freeze-time",
+          "only-a-lifetime-away",
+          "lately"
+        ]
+      },
+      {
+        "name": "Hiding the number one",
+        "songs": [
+          "anyone",
+          "i-aint-got-no-money",
+          "to-god-alone",
+          "lonely-city"
+        ]
+      },
+      {
+        "name": "On Daydreamer",
+        "songs": [
+          "legends",
+          "good-memories",
+          "paradise",
+          "blue-diamonds"
+        ]
+      },
+      {
+        "name": "Hiding a man's name",
+        "songs": [
+          "exhale",
+          "thanks-from-young-pop-renegades-vol-2",
+          "lunar-turtle-dance",
+          "system-victim"
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "name": "A day",
+        "songs": [
+          "today-is-the-day",
+          "the-day-is-coming",
+          "someday-well-be-free",
+          "the-12-days-of-christmas-how-it-should-be"
+        ]
+      },
+      {
+        "name": "Disappeared",
+        "songs": [
+          "gone",
+          "ghost",
+          "fade",
+          "hideaway"
+        ]
+      },
+      {
+        "name": "Ends in \"you\" (or Ü)",
+        "songs": [
+          "reaching-out-to-you",
+          "lost-in-you",
+          "i-miss-",
+          "find-"
+        ]
+      },
+      {
+        "name": "Has \"ever\" in it",
+        "songs": [
+          "never-giving-up-on-you",
+          "wherever-you-are",
+          "every-other-day",
+          "awol-slowed-reverbed"
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "name": "Fire",
+        "songs": [
+          "down-in-flames",
+          "kindle",
+          "spark",
+          "burn-like-embers-re-ignited"
+        ]
+      },
+      {
+        "name": "Love",
+        "songs": [
+          "my-love",
+          "love-divine",
+          "ive-always-loved-you",
+          "your-love-is-a-mystery"
+        ]
+      },
+      {
+        "name": "Heading down",
+        "songs": [
+          "falling-faster",
+          "skydiving",
+          "deeper",
+          "mistletoe-meltdown"
+        ]
+      },
+      {
+        "name": "Hiding \"art\"",
+        "songs": [
+          "martian-party",
+          "earth-to-sky",
+          "bleeding-hearts",
+          "fire-burning-in-my-heart"
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "name": "Colors",
+        "songs": [
+          "baby-blue",
+          "_-sad-shade-of-blue-interlude",
+          "ultraviolet",
+          "roses"
+        ]
+      },
+      {
+        "name": "Calm down",
+        "songs": [
+          "breathe",
+          "let-go",
+          "lay-low",
+          "calmer-of-the-storm"
+        ]
+      },
+      {
+        "name": "Has \"all\" in it",
+        "songs": [
+          "heaven-calling",
+          "all-im-after",
+          "all-around-de-world",
+          "all-out-remix"
+        ]
+      },
+      {
+        "name": "Hiding food or drink",
+        "songs": [
+          "sailboat",
+          "defeated-by-a-butterfly",
+          "exhale",
+          "perfect-pearl"
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "name": "Looking",
+        "songs": [
+          "see-your-face",
+          "i-wont-look-back",
+          "telescope",
+          "would-they-see-matthew-parker-remix"
+        ]
+      },
+      {
+        "name": "Lord, Deo, Him and He",
+        "songs": [
+          "holy-is-the-lord",
+          "soli-deo-gloria",
+          "i-believe-in-him",
+          "he-died-to-give-me-life"
+        ]
+      },
+      {
+        "name": "Has a number",
+        "songs": [
+          "one-life",
+          "one-last-look",
+          "the-12-days-of-christmas-how-it-should-be",
+          "just-as-he-promised-2014-mix"
+        ]
+      },
+      {
+        "name": "Has \"king\" in it",
+        "songs": [
+          "christ-my-king",
+          "king-of-the-universe",
+          "we-3-kings",
+          "sleepwalking-from-young-pop-renegades-vol-2"
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "name": "Has \"sky\" in it",
+        "songs": [
+          "night-sky",
+          "endless-sky",
+          "skydiving",
+          "earth-to-sky"
+        ]
+      },
+      {
+        "name": "Birds and feathers",
+        "songs": [
+          "sparrow",
+          "phoenix",
+          "birds-eye-view",
+          "featherlight"
+        ]
+      },
+      {
+        "name": "Places",
+        "songs": [
+          "paradise",
+          "lonely-city",
+          "dreamworld",
+          "summer-home"
+        ]
+      },
+      {
+        "name": "Hiding an animal",
+        "songs": [
+          "shadowlands",
+          "heathens",
+          "canyon-of-desperation",
+          "i-cant-imagine"
+        ]
+      }
+    ]
+  },
+  {
+    "groups": [
+      {
+        "name": "Memories",
+        "songs": [
+          "remember-me",
+          "good-memories",
+          "melancholy-memories",
+          "take-me-back"
+        ]
+      },
+      {
+        "name": "Weather",
+        "songs": [
+          "weatherboy",
+          "cloudwalker",
+          "jack-frost-cant-freeze-time",
+          "calmer-of-the-storm"
+        ]
+      },
+      {
+        "name": "More than before",
+        "songs": [
+          "braver",
+          "deeper",
+          "bigger-picture",
+          "falling-faster"
+        ]
+      },
+      {
+        "name": "Hiding a body part",
+        "songs": [
+          "legends",
+          "wishing-well",
+          "reaching-out-to-you",
+          "mistletoe-meltdown"
+        ]
+      }
+    ]
+  }
+]

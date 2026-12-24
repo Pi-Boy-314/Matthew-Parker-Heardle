@@ -1,6 +1,14 @@
 {
+  "artist": "matthew",
   "heardle-name": "Matthew Parker",
+  "site-url": "https://matthew-parker-heardle.vercel.app/",
   "start-date": "2026-01-26T06:00:00.000Z",
+  "timezone": "America/New_York",
+  "now-playing": {
+    "title": "Walmart",
+    "artist": "Matthew Parker",
+    "album": "Walmart"
+  },
   "guess-number": 6,
   "times": [
     1,
@@ -84,6 +92,34 @@
   "!COMMENT!": "Variant link is  \"infinite\" when infinite is false, or \"base game\" when infinite is true",
   "variant-link": "https://www.youtube.com/watch?v=ksX_ClqqpQs",
   "song-list-link": "https://raw.githubusercontent.com/pi-boy-314/matthew-parker-heardles/refs/heads/main/src/settings/music.json",
+  "repo": "https://github.com/Pi-Boy-314/Matthew-Parker-Heardle",
+  "links": [
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@MatthewParkerTunes",
+      "detail": "@MatthewParkerTunes"
+    },
+    {
+      "name": "Spotify",
+      "url": "https://open.spotify.com/artist/0QT3cPPXMGYtTG3kN8Ez54",
+      "detail": "Artist page"
+    },
+    {
+      "name": "Apple Music",
+      "url": "https://music.apple.com/us/artist/matthew-parker/79499070",
+      "detail": "Artist page"
+    },
+    {
+      "name": "Website",
+      "url": "https://matthewparkermusic.com",
+      "detail": "Official site"
+    },
+    {
+      "name": "Discord",
+      "url": "https://discord.gg/5QRXAcUMkN",
+      "detail": "Join the server"
+    }
+  ],
   "related-heardles": [
     {
       "name": "Sam Bowman Heardle",

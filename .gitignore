@@ -11,6 +11,7 @@ node_modules
 .DS_Store
 dist
 dist-ssr
+dist-playtest
 coverage
 *.local
 .vite
@@ -39,5 +40,15 @@ public/audio/*.m4a
 
 # Python virtualenv for tools/ scripts (yt-dlp)
 .venv
+
+# Players' feedback from testing at home
+/feedback
 .env*
 __pycache__/
+
+# Full songs and what the sound tools make of them (docs/SETUP.md)
+/songs-*
+
+# Working notes
+/plan.md
+/progress.md
